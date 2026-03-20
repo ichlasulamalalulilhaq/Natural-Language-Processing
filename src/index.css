@@ -700,17 +700,189 @@ a:hover {
   color: var(--text-muted);
 }
 
-/* Responsive */
+/* Responsive - Tablet */
 @media (max-width: 768px) {
   .landing-hero-full {
-    min-height: 80vh;
+    min-height: 100vh;
+    padding: 2rem 1.5rem;
+  }
+
+  .landing-hero-full .landing-hero-content {
+    padding: 0 1.5rem;
+  }
+
+  .landing-label {
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
   }
 
   .landing-title {
-    font-size: 2.5rem;
+    font-size: 3rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .landing-author {
+    font-size: 1rem;
+  }
+
+  .landing-divider {
+    width: 50px;
+    margin: 1.5rem auto;
+  }
+
+  .landing-btn {
+    padding: 0.9rem 2.2rem;
+    font-size: 0.95rem;
+    margin-top: 1.5rem;
+  }
+
+  .materi-header {
+    padding: 3rem 1.5rem;
   }
 
   .materi-header h1 {
-    font-size: 2rem;
+    font-size: 2.2rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .materi-header p {
+    font-size: 1rem;
+  }
+
+  .materi-section {
+    padding: 3rem 1.5rem;
+  }
+}
+
+/* Responsive - Mobile */
+@media (max-width: 480px) {
+  .landing-hero-full {
+    min-height: 100vh;
+    padding: 1.5rem 1rem;
+  }
+
+  .landing-hero-full .landing-hero-content {
+    padding: 0 1rem;
+  }
+
+  .landing-label {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.8rem;
+  }
+
+  .landing-title {
+    font-size: 2.2rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    letter-spacing: -0.5px;
+  }
+
+  .landing-author {
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .landing-divider {
+    width: 40px;
+    height: 2px;
+    margin: 1rem auto;
+  }
+
+  .landing-btn {
+    padding: 0.8rem 2rem;
+    font-size: 0.9rem;
+    margin-top: 1.2rem;
+  }
+
+  .materi-header {
+    padding: 2rem 1rem;
+  }
+
+  .materi-header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .materi-header p {
+    font-size: 0.9rem;
+  }
+
+  .materi-section {
+    padding: 2rem 1rem;
+  }
+
+  .materi-card {
+    padding: 1.75rem;
+  }
+
+  .materi-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .materi-card p {
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+  }
+
+  .article-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .article-page {
+    padding: 1.5rem 1rem 2rem;
+  }
+
+  .toc {
+    padding: 1.25rem 1.25rem;
+    margin-bottom: 2rem;
+  }
+
+  .toc h2 {
+    font-size: 0.9rem;
+  }
+
+  .toc li {
+    font-size: 0.85rem;
+  }
+
+  .article-content h2 {
+    font-size: 1.4rem;
+    margin: 2rem 0 1rem;
+  }
+
+  .article-content h3 {
+    font-size: 1.05rem;
+    margin: 1.5rem 0 0.6rem;
+  }
+
+  .article-content h4 {
+    font-size: 0.95rem;
+    margin: 1.2rem 0 0.4rem;
+  }
+
+  .article-content p {
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+  }
+
+  .article-content ul,
+  .article-content ol {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+  }
+
+  .article-content li {
+    margin-bottom: 0.6rem;
+  }
+
+  .references li {
+    font-size: 0.85rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .references li a {
+    font-size: 0.8rem;
   }
 }
